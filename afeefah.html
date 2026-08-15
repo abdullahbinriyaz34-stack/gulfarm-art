@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gulfamart | Premium Pashmina Shawls</title>
+
+<meta name="description"
+content="Gulfamart offers elegant Pashmina Shawls throughout India. Owner: Riyaz Ahmed Mir.">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Georgia,"Times New Roman",serif;
+    background:#faf7f1;
+    color:#33241c;
+    line-height:1.6;
+}
+
+/* HEADER */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#321d14;
+    color:white;
+    padding:16px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 3px 15px rgba(0,0,0,.20);
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.logo span{
+    color:#d9b56d;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:24px;
+    font:15px Arial,sans-serif;
+}
+
+nav a:hover{
+    color:#d9b56d;
+}
+
+/* HERO */
+
+.hero{
+    min-height:88vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:40px 20px;
+
+    background:
+    linear-gradient(
+        rgba(45,27,18,.78),
+        rgba(45,27,18,.78)
+    ),
+    linear-gradient(135deg,#6d4b38,#2f1c13);
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero-small{
+    font:13px Arial,sans-serif;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    color:#e5c889;
+    margin-bottom:15px;
+}
+
+.hero h1{
+    font-size:65px;
+    margin-bottom:15px;
+    letter-spacing:2px;
+}
+
+.hero h1 span{
+    color:#e4c47f;
+}
+
+.hero p{
+    font-size:21px;
+    max-width:700px;
+    margin:0 auto 30px;
+}
+
+.button{
+    display:inline-block;
+    padding:14px 28px;
+    margin:6px;
+    background:#d2aa60;
+    color:#2d1b11;
+    text-decoration:none;
+    border-radius:5px;
+    font:700 15px Arial,sans-serif;
+    transition:.3s;
+}
+
+.button:hover{
+    background:#f0d49b;
+    transform:translateY(-2px);
+}
+
+.button-dark{
+    background:#382218;
+    color:white;
+}
+
+/* SECTIONS */
+
+section{
+    padding:80px 7%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:42px;
+    color:#45291d;
+    margin-bottom:12px;
+}
+
+.section-subtitle{
+    text-align:center;
+    max-width:720px;
+    margin:0 auto 45px;
+    color:#6d5a4c;
+    font:16px Arial,sans-serif;
+}
+
+/* PRODUCTS */
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:28px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.product-card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(50,30,20,.12);
+    transition:.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(50,30,20,.18);
+}
+
+.product-image{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    display:block;
+    background:#eee;
+}
+
+.product-content{
+    padding:25px;
+    text-align:center;
+}
+
+.product-content h3{
+    font-size:24px;
+    color:#44291d;
+    margin-bottom:10px;
+}
+
+.product-content p{
+    font:15px Arial,sans-serif;
+    color:#6b5a4d;
+}
+
+.price{
+    color:#a06d1f;
+    font:bold 18px Arial,sans-serif;
+    margin:14px 0;
+}
+
+/* ABOUT */
+
+.about{
+    background:#eee1cf;
+}
+
+.about-content{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+
+.about-content p{
+    margin-bottom:18px;
+    font-size:18px;
+}
+
+/* FEATURES */
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:22px;
+    max-width:1100px;
+    margin:42px auto 0;
+}
+
+.feature{
+    background:white;
+    padding:30px 20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,.07);
+}
+
+.feature-icon{
+    font-size:42px;
+    margin-bottom:12px;
+}
+
+.feature h3{
+    margin-bottom:8px;
+    color:#4a2b1d;
+}
+
+.feature p{
+    font:14px Arial,sans-serif;
+    color:#6b5a4d;
+}
+
+/* CONTACT */
+
+.contact{
+    background:#f1eadf;
+    text-align:center;
+}
+
+.contact-box{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:45px;
+    border-radius:14px;
+    box-shadow:0 8px 30px rgba(0,0,0,.10);
+}
+
+.contact-box p{
+    font:18px Arial,sans-serif;
+    margin:12px 0;
+}
+
+.phone{
+    font-size:25px !important;
+    font-weight:bold;
+    color:#7a4c1f;
+}
+
+.phone a{
+    color:inherit;
+    text-decoration:none;
+}
+
+/* FOOTER */
+
+footer{
+    background:#2c1910;
+    color:white;
+    text-align:center;
+    padding:35px 20px;
+}
+
+footer .footer-logo{
+    font-size:27px;
+    font-weight:bold;
+    color:#e0bd76;
+    margin-bottom:10px;
+}
+
+footer p{
+    font:14px Arial,sans-serif;
+    margin:5px;
+    color:#e4d8cb;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+    position:fixed;
+    right:22px;
+    bottom:22px;
+    width:62px;
+    height:62px;
+    border-radius:50%;
+    background:#25D366;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    font:700 15px Arial,sans-serif;
+    box-shadow:0 5px 20px rgba(0,0,0,.3);
+    z-index:2000;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    .products{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .features{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+}
+
+@media(max-width:650px){
+
+    header{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    nav a{
+        margin:0 7px;
+        font-size:13px;
+    }
+
+    .hero{
+        min-height:75vh;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .hero p{
+        font-size:17px;
+    }
+
+    section{
+        padding:60px 5%;
+    }
+
+    .section-title{
+        font-size:32px;
+    }
+
+    .products,
+    .features{
+        grid-template-columns:1fr;
+    }
+
+    .contact-box{
+        padding:30px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">
+        Gulfa<span>mart</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Collection</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="hero-small">
+            Authentic Kashmiri Craftsmanship
+        </div>
+
+        <h1>
+            The Art of <span>Pashmina</span>
+        </h1>
+
+        <p>
+            Discover elegant Pashmina Shawls inspired by
+            the timeless beauty and heritage of Kashmir.
+        </p>
+
+        <a href="#products" class="button">
+            Explore Collection
+        </a>
+
+        <a href="#contact" class="button button-dark">
+            Contact Us
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- PRODUCTS -->
+
+<section id="products">
+
+    <h2 class="section-title">
+        Our Pashmina Collection
+    </h2>
+
+    <p class="section-subtitle">
+        Discover beautiful Pashmina Shawls designed for
+        elegance, warmth and timeless style.
+    </p>
+
+
+    <div class="products">
+
+
+        <!-- PASHMINA IMAGE 1 -->
+
+        <div class="product-card">
+
+            <img
+                class="product-image"
+                src="https://loremflickr.com/900/900/pashmina,shawl?lock=101"
+                alt="Pashmina Shawl"
+            >
+
+            <div class="product-content">
+
+                <h3>
+                    Classic Pashmina
+                </h3>
+
+                <p>
+                    A graceful Pashmina Shawl suitable
+                    for elegant occasions.
+                </p>
+
+                <div class="price">
+                    Price on Request
+                </div>
+
+                <a class="button" href="#contact">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PASHMINA IMAGE 2 -->
+
+        <div class="product-card">
+
+            <img
+                class="product-image"
+                src="https://loremflickr.com/900/900/pashmina,shawl?lock=102"
+                alt="Pashmina Shawl"
+            >
+
+            <div class="product-content">
+
+                <h3>
+                    Floral Pashmina
+                </h3>
+
+                <p>
+                    A beautiful floral-style Pashmina
+                    Shawl with traditional character.
+                </p>
+
+                <div class="price">
+                    Price on Request
+                </div>
+
+                <a class="button" href="#contact">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PASHMINA IMAGE 3 -->
+
+        <div class="product-card">
+
+            <img
+                class="product-image"
+                src="https://loremflickr.com/900/900/pashmina,shawl?lock=103"
+                alt="Pashmina Shawl"
+            >
+
+            <div class="product-content">
+
+                <h3>
+                    Elegant Pashmina
+                </h3>
+
+                <p>
+                    A refined Pashmina design for
+                    everyday luxury.
+                </p>
+
+                <div class="price">
+                    Price on Request
+                </div>
+
+                <a class="button" href="#contact">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PASHMINA IMAGE 4 -->
+
+        <div class="product-card">
+
+            <img
+                class="product-image"
+                src="https://loremflickr.com/900/900/pashmina,shawl?lock=104"
+                alt="Pashmina Shawl"
+            >
+
+            <div class="product-content">
+
+                <h3>
+                    Heritage Pashmina
+                </h3>
+
+                <p>
+                    Inspired by the beautiful heritage
+                    of Kashmiri shawl craftsmanship.
+                </p>
+
+                <div class="price">
+                    Price on Request
+                </div>
+
+                <a class="button" href="#contact">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PASHMINA IMAGE 5 -->
+
+        <div class="product-card">
+
+            <img
+                class="product-image"
+                src="https://loremflickr.com/900/900/pashmina,shawl?lock=105"
+                alt="Pashmina Shawl"
+            >
+
+            <div class="product-content">
+
+                <h3>
+                    Luxury Pashmina
+                </h3>
+
+                <p>
+                    A luxurious shawl suitable for
+                    celebrations and special occasions.
+                </p>
+
+                <div class="price">
+                    Price on Request
+                </div>
+
+                <a class="button" href="#contact">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PASHMINA IMAGE 6 -->
+
+        <div class="product-card">
+
+            <img
+                class="product-image"
+                src="https://loremflickr.com/900/900/pashmina,shawl?lock=106"
+                alt="Pashmina Shawl"
+            >
+
+            <div class="product-content">
+
+                <h3>
+                    Premium Collection
+                </h3>
+
+                <p>
+                    A premium Pashmina style for
+                    elegant gifting and occasions.
+                </p>
+
+                <div class="price">
+                    Price on Request
+                </div>
+
+                <a class="button" href="#contact">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <h2 class="section-title">
+        About Gulfamart
+    </h2>
+
+    <div class="about-content">
+
+        <p>
+            Welcome to <strong>Gulfamart</strong>, a Pashmina
+            Shawl business dedicated to bringing the elegance
+            and beauty of Kashmir to customers throughout India.
+        </p>
+
+        <p>
+            Our collection celebrates traditional artistry
+            and timeless Pashmina style while giving customers
+            an easy way to discover our products and contact us.
+        </p>
+
+        <p>
+            <strong>Owner:</strong> Riyaz Ahmed Mir
+        </p>
+
+    </div>
+
+
+    <div class="features">
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                🧣
+            </div>
+
+            <h3>
+                Premium Shawls
+            </h3>
+
+            <p>
+                Beautiful Pashmina Shawls for
+                different occasions.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                🏔️
+            </div>
+
+            <h3>
+                Kashmiri Heritage
+            </h3>
+
+            <p>
+                Inspired by the artistic traditions
+                of Kashmir.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                🇮🇳
+            </div>
+
+            <h3>
+                India-Wide Service
+            </h3>
+
+            <p>
+                Serving customers throughout India.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                ✨
+            </div>
+
+            <h3>
+                Elegant Designs
+            </h3>
+
+            <p>
+                Traditional beauty with elegant style.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">
+        Contact Gulfamart
+    </h2>
+
+    <p class="section-subtitle">
+        Interested in a Pashmina Shawl?
+        Contact us for prices, availability and orders.
+    </p>
+
+
+    <div class="contact-box">
+
+        <p>
+            <strong>Business:</strong>
+            Gulfamart
+        </p>
+
+        <p>
+            <strong>Owner:</strong>
+            Riyaz Ahmed Mir
+        </p>
+
+        <p class="phone">
+            📞
+            <a href="tel:9878513042">
+                987-85-13-04-2
+            </a>
+        </p>
+
+        <p>
+            <strong>Service:</strong>
+            Throughout India
+        </p>
+
+        <br>
+
+        <a class="button" href="tel:9878513042">
+            📞 Call Now
+        </a>
+
+        <a
+            class="button"
+            href="https://wa.me/919878513042?text=Hello%20Gulfamart%2C%20I%20am%20interested%20in%20your%20Pashmina%20Shawls."
+            target="_blank"
+        >
+            💬 WhatsApp Us
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-logo">
+        GULFAMART
+    </div>
+
+    <p>
+        Premium Pashmina Shawls
+    </p>
+
+    <p>
+        Inspired by the timeless beauty of Kashmir
+    </p>
+
+    <p>
+        Serving Customers Throughout India
+    </p>
+
+    <br>
+
+    <p>
+        Owner: Riyaz Ahmed Mir
+    </p>
+
+    <p>
+        Contact: 987-85-13-04-2
+    </p>
+
+    <br>
+
+    <p>
+        © 2026 Gulfamart. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- WHATSAPP -->
+
+<a
+    class="whatsapp"
+    href="https://wa.me/919878513042?text=Hello%20Gulfamart%2C%20I%20am%20interested%20in%20your%20Pashmina%20Shawls."
+    target="_blank"
+    title="Chat with Gulfamart on WhatsApp"
+>
+    WA
+</a>
+
+</body>
+</html>
